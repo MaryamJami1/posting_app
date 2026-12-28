@@ -1,0 +1,206 @@
+Project Roadmap
+1. Phase 1 — Frontend Development
+   
+   HTML, CSS, JavaScript se complete UI aur dummy posts.
+2. Phase 2 — Backend & Database
+   
+   Express server, MongoDB connection, Mongoose Model aur Image Upload.
+3. Phase 3 — Backend CRUD & Features
+   
+   Create, Read, Update, Delete, Like aur Comment APIs.
+4. Phase 4 — Frontend & Backend Integration
+   
+   Fetch API se frontend ko backend ke saath connect karna aur complete testing.
+
+
+
+
+Phase 1
+Create a Facebook-style Social Media Post Feed frontend using only HTML, CSS and Vanilla JavaScript.
+
+Requirements:
+
+1. Create index.html, style.css and script.js.
+2. Design a Facebook-inspired navbar.
+3. Create a post composer section with:
+   - Text input area.
+   - Image upload option.
+   - Create Post button.
+4. Display sample posts as cards.
+5. Each post should contain:
+   - User name.
+   - Post text.
+   - Post image.
+   - Like button with count.
+   - Comment section.
+   - Edit and Delete buttons.
+6. Make the design clean, modern and responsive.
+7. Use dummy data for now.
+8. Do not use React, Bootstrap or any frontend framework.
+9. Do not create backend functionality yet.
+
+Keep the code beginner-friendly and well organized.
+
+
+
+
+
+phase 2
+posting_app
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── backend/
+│   ├── models/
+│   │   └── Post.js
+│   ├── uploads/
+│   ├── server.js
+│   ├── .env
+│   └── package.json
+
+
+
+Continue the existing Facebook Post Clone project.
+
+Now create the backend using Node.js, Express.js, MongoDB and Mongoose.
+
+Requirements:
+
+1. Create a backend folder.
+2. Initialize Node.js project.
+3. Install express, mongoose, dotenv, cors and multer.
+4. Create an Express server in server.js.
+5. Connect MongoDB Atlas using Mongoose and environment variables.
+6. Create a Post model inside models/Post.js.
+
+Post Schema should contain:
+
+- userName: String
+- text: String
+- image: String
+- likes: Number (default 0)
+- comments: Array of objects containing comment text.
+- createdAt: Date (default current date).
+
+7. Configure express.json().
+8. Configure CORS.
+9. Configure Multer for image uploads.
+10. Store uploaded images inside the backend/uploads folder.
+11. Configure Express to serve uploaded images using express.static().
+12. Keep MongoDB connection details inside .env.
+13. Do not expose database credentials in frontend code.
+
+Do not implement CRUD APIs yet.
+
+Keep the code simple and beginner-friendly. Explain the purpose of every file.
+
+
+
+
+
+
+phase 3
+Continue the existing Facebook Post Clone backend.
+
+Now implement all Post CRUD APIs and additional features using Express.js and Mongoose.
+
+Requirements:
+
+1. Create Post:
+   - POST /posts
+   - Accept post text and optional image.
+   - Save post data in MongoDB.
+   - Use Multer for image upload.
+
+2. Get All Posts:
+   - GET /posts
+   - Fetch all posts from MongoDB.
+   - Display latest posts first.
+
+3. Get Single Post:
+   - GET /posts/:id
+   - Find a single post using MongoDB ObjectId.
+
+4. Update Post:
+   - PUT /posts/:id
+   - Update post text.
+   - Allow optional image replacement.
+
+5. Delete Post:
+   - DELETE /posts/:id
+   - Delete post from MongoDB.
+
+6. Like Post:
+   - PUT /posts/:id/like
+   - Increase likes count by one.
+
+7. Unlike Post:
+   - Add functionality to decrease likes count by one.
+   - Do not allow negative likes.
+
+8. Add Comment:
+   - POST /posts/:id/comments
+   - Add a new comment to the selected post.
+
+9. Make sure every API returns proper JSON responses.
+10. Add basic error handling for invalid IDs and missing posts.
+
+Keep routes organized and code beginner-friendly.
+
+Do not modify the frontend in this phase.
+
+
+
+
+phase 4 
+Continue the existing Facebook Post Clone project.
+
+Now connect the frontend with the Express.js backend and MongoDB.
+
+Requirements:
+
+1. Replace all dummy post data with real data fetched from the backend.
+
+2. Create Post:
+   - Submit post text using Fetch API.
+   - Upload images using FormData.
+   - Send data to POST /posts.
+
+3. Get Posts:
+   - Fetch all posts from GET /posts.
+   - Display posts dynamically on the frontend.
+
+4. Like and Unlike:
+   - Connect Like button with backend API.
+   - Update like count without refreshing the page.
+
+5. Comments:
+   - Allow users to add comments.
+   - Display comments under their respective posts.
+
+6. Update Post:
+   - Allow users to edit their post text.
+   - Send updated data to PUT /posts/:id.
+
+7. Delete Post:
+   - Allow users to delete posts.
+   - Remove deleted posts from the frontend.
+
+8. Display uploaded images correctly using the backend image URL.
+
+9. Make sure the frontend and backend are fully connected and working together.
+
+10. Configure Express to serve the frontend static files using express.static().
+
+11. Use the correct API endpoints in frontend fetch() requests.
+
+12. Configure CORS if frontend and backend run on different ports.
+
+13. Test all features including Create Post, Get Posts, Like, Comment, Update and Delete.
+
+14. Do not leave any frontend or backend functionality disconnected.
+
+Keep the existing design and project structure. Fix any errors and make sure the complete application works.
